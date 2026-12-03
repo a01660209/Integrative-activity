@@ -1,0 +1,4 @@
+Initial conditions from,Val perplexity,CNN accuracy (image),Consistency of generated text,"Consistency, upper-body",Agreement generated-text vs CNN,Control: shuffled embeddings,Distinct descriptions
+SE-GarmentNet (Triana),3.678649124776177,0.9274,0.9195,0.8515,0.9557,0.1004,185
+ResGarmentNet (Luis),3.672279632477246,0.9314,0.9206,0.85525,0.9503,0.1004,199
+LiteGarmentNet (José),3.689351726213173,0.9178,0.9092,0.83925,0.9483,0.1004,211
